@@ -2,38 +2,34 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a3a3a,100:bdbdbd&height=110&section=header&animation=twinkling" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-hero.svg" width="100%" alt="riya.exe"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-hero.svg" width="100%" alt="riya.exe"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=8C8C8C&center=true&vCenter=true&width=700&lines=%E2%99%A1+hi%2C+i'm+riya+%E2%99%A1;Software+Engineer+%40+Dassault+Syst%C3%A8mes;making+GPUs+sweat+%C2%B7+making+LLMs+behave;exploring+Context+Engineering+%26+MCP;making+machines+think.+making+ideas+move." alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=8C8C8C&center=true&vCenter=true&width=700&lines=hi%2C+i'm+riya;Software+Engineer+%40+Dassault+Syst%C3%A8mes;making+GPUs+sweat+%C2%B7+making+LLMs+behave;exploring+Context+Engineering+%26+MCP;making+machines+think.+making+ideas+move." alt="typing"/>
 
 ![](https://komarev.com/ghpvc/?username=jigglypufflazybaby&color=444444&style=for-the-badge&label=VISITORS)
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-loading.svg" width="70%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-loading.svg" width="70%"/>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-t-about.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-t-about.svg" width="100%"/>
 
 <br/>
 
-professionally making GPUs sweat.
-software engineer @ dassault systèmes, building AI that (usually) behaves.<br/>
-i wrangle LLMs, ship features, debug things that worked five minutes ago,<br/>and pretend the cloud bill isn't my problem.
-
-`intelligence is a material ♡ handle with curiosity`
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-about.svg" width="100%" alt="Professionally making GPUs sweat. Software Engineer @ Dassault Systèmes, building AI that (usually) behaves."/>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-t-learning.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-t-learning.svg" width="100%"/>
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1200&color=8C8C8C&center=true&vCenter=true&width=600&lines=Context+Engineering;Model+Context+Protocol+(MCP);Agentic+AI+Workflows;RAG+%26+Vector+Databases;Fine-tuning+%26+Evaluating+LLMs;Prompt+Engineering" />
 
 <details>
-<summary><b>♡ click me: ask me about ♡</b></summary>
+<summary><b>✦ click me: ask me about ✦</b></summary>
 <br/>
 
 <img src="https://img.shields.io/badge/AI-2E2E2E?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLMs-444444?style=for-the-badge"/> <img src="https://img.shields.io/badge/Backend-5E5E5E?style=for-the-badge"/> <img src="https://img.shields.io/badge/Python-777777?style=for-the-badge"/> <img src="https://img.shields.io/badge/APIs-8A8A8A?style=for-the-badge"/> <img src="https://img.shields.io/badge/System%20Design-9A9A9A?style=for-the-badge"/>
@@ -42,7 +38,7 @@ i wrangle LLMs, ship features, debug things that worked five minutes ago,<br/>an
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-t-work.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-t-work.svg" width="100%"/>
 
 <sub>small collection · big curiosity · more experiments in progress</sub>
 
@@ -50,13 +46,13 @@ i wrangle LLMs, ship features, debug things that worked five minutes ago,<br/>an
 
 - ✿ **Molecular dynamics, in parallel**: particle sim with CUDA + MPI. `C++` `CUDA` `OpenMPI` [↗](https://github.com/jigglypufflazybaby/mpi-molecular-dynamics)
 - ❀ **Weather, without the noise**: light, focused weather app. `HTML` `JS` `CSS` [↗](https://github.com/jigglypufflazybaby/weather-app)
-- ♡ **AI that behaves. Usually.**: playground for agents, retrieval & practical AI. `Python` `PyTorch` `LLMs` [↗](https://github.com/jigglypufflazybaby?tab=repositories)
+- ✦ **AI that behaves. Usually.**: playground for agents, retrieval & practical AI. `Python` `PyTorch` `LLMs` [↗](https://github.com/jigglypufflazybaby?tab=repositories)
 
 <div align="center">
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-t-skills.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-t-skills.svg" width="100%"/>
 
 <br/>
 
@@ -65,7 +61,7 @@ i wrangle LLMs, ship features, debug things that worked five minutes ago,<br/>an
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-t-stats.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-t-stats.svg" width="100%"/>
 
 <br/>
 
@@ -81,17 +77,17 @@ i wrangle LLMs, ship features, debug things that worked five minutes ago,<br/>an
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-t-contact.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-t-contact.svg" width="100%"/>
 
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-2E2E2E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riyasudrik03@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-444444?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riya-sudrik-aaa343247/) [![Portfolio](https://img.shields.io/badge/Portfolio-777777?style=for-the-badge&logo=vercel&logoColor=white)](https://riya-sudrik-portfolio.vercel.app/)
 
-<sub>have a good problem? let's make something matter ♡</sub>
+<sub>have a good problem? let's make something matter</sub>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/ry-divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/vx-divider.svg" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a3a3a,100:bdbdbd&height=110&section=footer&animation=twinkling"/>
 

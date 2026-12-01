@@ -1,0 +1,30 @@
+[33mcommit ea4819df6c52759893165abb1406cd351170a5ce[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: aba0bba 99b2768
+Author: Riya Sudrik <riyasudrik03@gmail.com>
+Date:   Tue Dec 1 11:43:28 2026 +0530
+
+    Merge branch 'main' of https://github.com/jigglypufflazybaby/jigglypufflazybaby
+
+[33mcommit aba0bbaaee939e7f944320b8a8c8ea49e66cda18[m
+Author: Riya Sudrik <riyasudrik03@gmail.com>
+Date:   Tue Dec 1 11:43:26 2026 +0530
+
+    remove junk files
+
+ copy       | 0
+ git        | 0
+ main       | 0
+ powershell | 0
+ 4 files changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit f4d611f611cf0a189722b7c866e11e28d9a86a64[m
+Author: Riya Sudrik <riyasudrik03@gmail.com>
+Date:   Tue Dec 1 11:42:27 2026 +0530
+
+    merge
+
+ copy       | 0
+ git        | 0
+ main       | 0
+ powershell | 0
+ 4 files changed, 0 insertions(+), 0 deletions(-)

@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/riya-page-4.svg" width="100%" alt="Riya — Software Engineer @ Dassault Systèmes, building AI that (usually) behaves."/>
+<img src="https://raw.githubusercontent.com/jigglypufflazybaby/jigglypufflazybaby/main/assets/riya-page-5.svg" width="100%" alt="Riya — Software Engineer @ Dassault Systèmes, building AI that (usually) behaves."/>
 </p>
 
 <p align="center">
